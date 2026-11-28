@@ -38,6 +38,14 @@
     "quota"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sujaltangde/RouteGrail.git"
+  },
+  "homepage": "https://github.com/sujaltangde/RouteGrail#readme",
+  "bugs": {
+    "url": "https://github.com/sujaltangde/RouteGrail/issues"
+  },
   "devDependencies": {
     "@types/node": "^22.9.0",
     "typescript": "^5.6.3"
